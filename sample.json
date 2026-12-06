@@ -1,0 +1,43 @@
+{
+  "categories": [
+    {
+      "name": "Books",
+      "cap": 12
+    },
+    {
+      "name": "Craft kits",
+      "cap": 5
+    },
+    {
+      "name": "Puzzles",
+      "cap": 0
+    }
+  ],
+  "donations": [
+    {
+      "id": "box-a",
+      "category": "Books",
+      "quantity": 8
+    },
+    {
+      "id": "box-b",
+      "category": "Books",
+      "quantity": 7
+    },
+    {
+      "id": "box-c",
+      "category": "Craft kits",
+      "quantity": 3
+    },
+    {
+      "id": "box-d",
+      "category": "Puzzles",
+      "quantity": 1
+    },
+    {
+      "id": "box-e",
+      "category": "Posters",
+      "quantity": 4
+    }
+  ]
+}
